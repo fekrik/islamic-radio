@@ -52,7 +52,7 @@
       "favicon": "./assets/favicon.png"
     },
     "extra": {
-      "catalogUrl": "https://catalog.barqlab.app/islamic-radio/stations.json"
+      "catalogUrl": "https://raw.githubusercontent.com/fekrik/islamic-radio/main/catalog/stations.json"
     }
   }
 }
