@@ -33,9 +33,7 @@ export const BARQ_APPS: BarqApp[] = [
     name: 'Pull Back',
     tagline: 'A daily photo puzzle. Guess the close-up as it zooms out.',
     icon: require('../../assets/barqlab/pull-back.png'),
-    // Not released on the App Store yet (Nov 2026), so iPhone users go through
-    // barqlab.app/get/pull-back, which can switch to the App Store on launch.
-    appStoreId: null,
+    appStoreId: '6839445589',
     playPackage: 'app.barqlab.pullback',
   },
   {
