@@ -19,12 +19,13 @@
           "microphonePermission": false,
           "recordAudioAndroid": false
         }
-      ]
+      ],
+      "./plugins/withAndroidReleaseSigning"
     ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.almojor.islamicradio",
-      "buildNumber": "1",
+      "buildNumber": "2",
       "infoPlist": {
         "UIBackgroundModes": [
           "audio"
@@ -46,7 +47,8 @@
         "WAKE_LOCK",
         "POST_NOTIFICATIONS"
       ],
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "versionCode": 2
     },
     "web": {
       "favicon": "./assets/favicon.png"
