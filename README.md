@@ -54,4 +54,4 @@ npm run test:catalog      # schema + search/filter checks
 ```
 
 The catalog URL is set in `app.json` → `expo.extra.catalogUrl`:
-`https://raw.githubusercontent.com/fekrik/islamic-radio/main/catalog/stations.json`
+`https://barqlab.app/catalog/islamic-radio/stations.json`

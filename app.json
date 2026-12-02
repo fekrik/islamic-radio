@@ -2,7 +2,7 @@
   "expo": {
     "name": "Islamic Radio",
     "slug": "islamic-radio",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
@@ -52,7 +52,7 @@
       "favicon": "./assets/favicon.png"
     },
     "extra": {
-      "catalogUrl": "https://raw.githubusercontent.com/fekrik/islamic-radio/main/catalog/stations.json"
+      "catalogUrl": "https://barqlab.app/catalog/islamic-radio/stations.json"
     }
   }
 }
