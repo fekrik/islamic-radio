@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T15:23:22.889Z",
-  "stationCount": 151,
+  "updatedAt": "2026-12-06T15:25:33.043Z",
+  "stationCount": 150,
   "categories": [
     {
       "id": "quran",
@@ -48,7 +48,7 @@
         "saudi",
         "makkah"
       ],
-      "latencyMs": 538,
+      "latencyMs": 874,
       "featured": true
     },
     {
@@ -69,7 +69,7 @@
         "uae",
         "sharjah"
       ],
-      "latencyMs": 455,
+      "latencyMs": 688,
       "featured": true
     },
     {
@@ -89,7 +89,7 @@
         "quran",
         "jordan"
       ],
-      "latencyMs": 643,
+      "latencyMs": 634,
       "featured": true
     },
     {
@@ -110,7 +110,7 @@
         "tunisia",
         "zitouna"
       ],
-      "latencyMs": 721,
+      "latencyMs": 1005,
       "featured": true
     },
     {
@@ -131,7 +131,7 @@
         "algeria",
         "coran"
       ],
-      "latencyMs": 745,
+      "latencyMs": 969,
       "featured": false
     },
     {
@@ -151,7 +151,7 @@
         "quran",
         "yemen"
       ],
-      "latencyMs": 805,
+      "latencyMs": 971,
       "featured": false
     },
     {
@@ -171,7 +171,7 @@
         "quran",
         "yemen"
       ],
-      "latencyMs": 910,
+      "latencyMs": 1015,
       "featured": false
     },
     {
@@ -191,7 +191,7 @@
         "quran",
         "libya"
       ],
-      "latencyMs": 1270,
+      "latencyMs": 1573,
       "featured": false,
       "fallbackUrls": [
         "https://live.munir.ly/proxy/almunir/stream"
@@ -215,7 +215,7 @@
         "sudais",
         "makkah"
       ],
-      "latencyMs": 1108,
+      "latencyMs": 990,
       "featured": true
     },
     {
@@ -236,7 +236,7 @@
         "shuraim",
         "makkah"
       ],
-      "latencyMs": 810,
+      "latencyMs": 975,
       "featured": true
     },
     {
@@ -256,7 +256,7 @@
         "reciters",
         "abdulbasit"
       ],
-      "latencyMs": 932,
+      "latencyMs": 1234,
       "featured": true
     },
     {
@@ -276,7 +276,7 @@
         "reciters",
         "minshawi"
       ],
-      "latencyMs": 640,
+      "latencyMs": 809,
       "featured": true
     },
     {
@@ -296,7 +296,7 @@
         "reciters",
         "dosari"
       ],
-      "latencyMs": 825,
+      "latencyMs": 1402,
       "featured": true
     },
     {
@@ -316,7 +316,7 @@
         "reciters",
         "alafasy"
       ],
-      "latencyMs": 721,
+      "latencyMs": 1052,
       "featured": true
     },
     {
@@ -336,7 +336,7 @@
         "reciters",
         "hussary"
       ],
-      "latencyMs": 717,
+      "latencyMs": 896,
       "featured": true
     },
     {
@@ -356,7 +356,7 @@
         "reciters",
         "tarateel"
       ],
-      "latencyMs": 718,
+      "latencyMs": 1041,
       "featured": false
     },
     {
@@ -376,7 +376,7 @@
         "lectures",
         "adhkar"
       ],
-      "latencyMs": 710,
+      "latencyMs": 993,
       "featured": false
     },
     {
@@ -396,7 +396,7 @@
         "lectures",
         "seerah"
       ],
-      "latencyMs": 713,
+      "latencyMs": 933,
       "featured": false
     },
     {
@@ -417,7 +417,7 @@
         "egypt",
         "cairo"
       ],
-      "latencyMs": 529,
+      "latencyMs": 569,
       "featured": true
     },
     {
@@ -438,7 +438,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 196
+      "latencyMs": 268
     },
     {
       "id": "mp3quran-2",
@@ -458,7 +458,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 200
+      "latencyMs": 275
     },
     {
       "id": "mp3quran-3",
@@ -478,7 +478,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 191
+      "latencyMs": 265
     },
     {
       "id": "mp3quran-8",
@@ -498,7 +498,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 193
+      "latencyMs": 259
     },
     {
       "id": "mp3quran-14",
@@ -518,7 +518,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 188
+      "latencyMs": 262
     },
     {
       "id": "mp3quran-18",
@@ -538,7 +538,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 213
+      "latencyMs": 304
     },
     {
       "id": "mp3quran-26",
@@ -558,7 +558,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 214
+      "latencyMs": 309
     },
     {
       "id": "mp3quran-30",
@@ -578,7 +578,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 219
+      "latencyMs": 327
     },
     {
       "id": "mp3quran-31",
@@ -598,7 +598,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 396
+      "latencyMs": 310
     },
     {
       "id": "mp3quran-32",
@@ -618,7 +618,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 231
+      "latencyMs": 290
     },
     {
       "id": "mp3quran-33",
@@ -638,7 +638,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 365
+      "latencyMs": 324
     },
     {
       "id": "mp3quran-36",
@@ -658,7 +658,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 228
+      "latencyMs": 314
     },
     {
       "id": "mp3quran-38",
@@ -678,7 +678,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 198
+      "latencyMs": 290
     },
     {
       "id": "mp3quran-46",
@@ -698,7 +698,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 216
+      "latencyMs": 297
     },
     {
       "id": "mp3quran-47",
@@ -718,7 +718,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 222
+      "latencyMs": 293
     },
     {
       "id": "mp3quran-48",
@@ -738,7 +738,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 200
+      "latencyMs": 298
     },
     {
       "id": "mp3quran-52",
@@ -758,7 +758,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 197
+      "latencyMs": 282
     },
     {
       "id": "mp3quran-53",
@@ -778,7 +778,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 221
+      "latencyMs": 307
     },
     {
       "id": "mp3quran-54",
@@ -798,7 +798,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 209
+      "latencyMs": 310
     },
     {
       "id": "mp3quran-56",
@@ -818,7 +818,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 224,
+      "latencyMs": 328,
       "fallbackUrls": [
         "https://backup.qurango.net/radio/hani_arrifai"
       ]
@@ -841,7 +841,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 209
+      "latencyMs": 383
     },
     {
       "id": "mp3quran-59",
@@ -861,7 +861,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 208
+      "latencyMs": 381
     },
     {
       "id": "mp3quran-60",
@@ -881,7 +881,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 210,
+      "latencyMs": 317,
       "fallbackUrls": [
         "https://backup.qurango.net/radio/yasser_almazroyee"
       ]
@@ -904,7 +904,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 203
+      "latencyMs": 364
     },
     {
       "id": "mp3quran-64",
@@ -924,7 +924,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 208
+      "latencyMs": 298
     },
     {
       "id": "mp3quran-68",
@@ -944,7 +944,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 213
+      "latencyMs": 350
     },
     {
       "id": "mp3quran-69",
@@ -964,7 +964,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 210
+      "latencyMs": 345
     },
     {
       "id": "mp3quran-70",
@@ -984,7 +984,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 194
+      "latencyMs": 266
     },
     {
       "id": "mp3quran-75",
@@ -1004,7 +1004,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 190
+      "latencyMs": 336
     },
     {
       "id": "mp3quran-77",
@@ -1024,7 +1024,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 192
+      "latencyMs": 278
     },
     {
       "id": "mp3quran-78",
@@ -1044,7 +1044,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 191
+      "latencyMs": 336
     },
     {
       "id": "mp3quran-80",
@@ -1064,7 +1064,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 205
+      "latencyMs": 342
     },
     {
       "id": "mp3quran-84",
@@ -1084,7 +1084,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 196
+      "latencyMs": 333
     },
     {
       "id": "mp3quran-90",
@@ -1104,7 +1104,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 194
+      "latencyMs": 334
     },
     {
       "id": "mp3quran-91",
@@ -1124,7 +1124,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 202
+      "latencyMs": 330
     },
     {
       "id": "mp3quran-117",
@@ -1144,7 +1144,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 185
+      "latencyMs": 328
     },
     {
       "id": "mp3quran-261",
@@ -1164,7 +1164,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 192
+      "latencyMs": 323
     },
     {
       "id": "mp3quran-21116",
@@ -1184,7 +1184,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 187
+      "latencyMs": 325
     },
     {
       "id": "mp3quran-109039",
@@ -1204,7 +1204,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 202
+      "latencyMs": 258
     },
     {
       "id": "mp3quran-109046",
@@ -1224,7 +1224,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 193
+      "latencyMs": 268
     },
     {
       "id": "mp3quran-109047",
@@ -1244,7 +1244,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 188
+      "latencyMs": 336
     },
     {
       "id": "mp3quran-109056",
@@ -1264,7 +1264,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 191
+      "latencyMs": 333
     },
     {
       "id": "mp3quran-113",
@@ -1284,7 +1284,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 185
+      "latencyMs": 265
     },
     {
       "id": "mp3quran-114",
@@ -1304,7 +1304,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 195
+      "latencyMs": 268
     },
     {
       "id": "mp3quran-116",
@@ -1324,7 +1324,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 188
+      "latencyMs": 272
     },
     {
       "id": "mp3quran-10903",
@@ -1344,7 +1344,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 191
+      "latencyMs": 275
     },
     {
       "id": "mp3quran-10904",
@@ -1364,7 +1364,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 217
+      "latencyMs": 298
     },
     {
       "id": "mp3quran-10907",
@@ -1384,7 +1384,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 188
+      "latencyMs": 260
     },
     {
       "id": "mp3quran-21115",
@@ -1404,7 +1404,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 196
+      "latencyMs": 265
     },
     {
       "id": "mp3quran-21117",
@@ -1424,7 +1424,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 223
+      "latencyMs": 290
     },
     {
       "id": "mp3quran-109069",
@@ -1444,7 +1444,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 202
+      "latencyMs": 265
     },
     {
       "id": "mp3quran-109076",
@@ -1464,7 +1464,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 186
+      "latencyMs": 286
     },
     {
       "id": "mp3quran-4",
@@ -1484,7 +1484,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 187
+      "latencyMs": 260
     },
     {
       "id": "mp3quran-5",
@@ -1504,7 +1504,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 192
+      "latencyMs": 305
     },
     {
       "id": "mp3quran-6",
@@ -1524,7 +1524,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 213
+      "latencyMs": 292
     },
     {
       "id": "mp3quran-7",
@@ -1544,7 +1544,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 189
+      "latencyMs": 306
     },
     {
       "id": "mp3quran-9",
@@ -1564,7 +1564,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 188
+      "latencyMs": 263
     },
     {
       "id": "mp3quran-10",
@@ -1584,7 +1584,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 213
+      "latencyMs": 295
     },
     {
       "id": "mp3quran-11",
@@ -1604,7 +1604,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 187
+      "latencyMs": 271
     },
     {
       "id": "mp3quran-12",
@@ -1624,7 +1624,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 187
+      "latencyMs": 263
     },
     {
       "id": "mp3quran-13",
@@ -1644,7 +1644,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 220
+      "latencyMs": 271
     },
     {
       "id": "mp3quran-15",
@@ -1664,7 +1664,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 210
+      "latencyMs": 262
     },
     {
       "id": "mp3quran-16",
@@ -1684,7 +1684,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 191
+      "latencyMs": 272
     },
     {
       "id": "mp3quran-19",
@@ -1704,7 +1704,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 202
+      "latencyMs": 284
     },
     {
       "id": "mp3quran-20",
@@ -1724,7 +1724,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 186
+      "latencyMs": 293
     },
     {
       "id": "mp3quran-21",
@@ -1744,7 +1744,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 189
+      "latencyMs": 259
     },
     {
       "id": "mp3quran-22",
@@ -1764,7 +1764,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 204
+      "latencyMs": 268
     },
     {
       "id": "mp3quran-23",
@@ -1784,7 +1784,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 190
+      "latencyMs": 472
     },
     {
       "id": "mp3quran-24",
@@ -1804,7 +1804,7 @@
         "quran",
         "mp3quran"
       ],
-      "latencyMs": 183,
+      "latencyMs": 288,
       "fallbackUrls": [
         "https://backup.qurango.net/radio/salah_albudair"
       ]
@@ -1830,7 +1830,7 @@
         "islam",
         "shia"
       ],
-      "latencyMs": 1112
+      "latencyMs": 741
     },
     {
       "id": "448ba0a5-0c40-4f53-adc6-9d7f8b6e5f6a",
@@ -1851,7 +1851,7 @@
         "islamic",
         "sunni"
       ],
-      "latencyMs": 872
+      "latencyMs": 917
     },
     {
       "id": "894f73d0-647d-461b-845c-95d8e14a1e32",
@@ -1873,7 +1873,7 @@
         "islam",
         "islamic"
       ],
-      "latencyMs": 638
+      "latencyMs": 797
     },
     {
       "id": "ffcdc7e1-089e-4dfb-b11f-c2dcb26ef923",
@@ -1891,7 +1891,7 @@
       "tags": [
         "quran"
       ],
-      "latencyMs": 514
+      "latencyMs": 1261
     },
     {
       "id": "2cc238bc-2466-4e27-a5ad-af7e02991220",
@@ -1909,7 +1909,7 @@
       "tags": [
         "quran"
       ],
-      "latencyMs": 278
+      "latencyMs": 441
     },
     {
       "id": "a182e5ba-a840-40bf-9e51-01bef3ad9e24",
@@ -1930,7 +1930,7 @@
         "mp3",
         "news"
       ],
-      "latencyMs": 550
+      "latencyMs": 292
     },
     {
       "id": "e441e30a-a8bf-47c4-b294-9335d231cfe5",
@@ -1949,7 +1949,7 @@
         "quran",
         "radio"
       ],
-      "latencyMs": 1248
+      "latencyMs": 1319
     },
     {
       "id": "0ec5f129-e885-49e0-85f2-b7bb55b135e2",
@@ -1969,7 +1969,7 @@
         "dakwah",
         "islam"
       ],
-      "latencyMs": 1379
+      "latencyMs": 1256
     },
     {
       "id": "b568ab8e-9d51-471d-8708-04deade2463d",
@@ -1988,7 +1988,7 @@
         "quran",
         "life guide"
       ],
-      "latencyMs": 1042
+      "latencyMs": 807
     },
     {
       "id": "e3ecb332-be77-4641-9b52-39cb4e79e042",
@@ -2011,7 +2011,7 @@
         "paris",
         "radio maghreb"
       ],
-      "latencyMs": 769
+      "latencyMs": 1516
     },
     {
       "id": "b7c46425-7fd3-4176-8e57-e3916ace3fd2",
@@ -2029,7 +2029,7 @@
       "tags": [
         "quran"
       ],
-      "latencyMs": 583
+      "latencyMs": 1374
     },
     {
       "id": "dfbfc1dd-cbed-44a3-a954-635459801c84",
@@ -2047,7 +2047,7 @@
       "tags": [
         "quran"
       ],
-      "latencyMs": 900
+      "latencyMs": 990
     },
     {
       "id": "3e1a2014-d426-4f74-b237-8c109054911e",
@@ -2067,7 +2067,7 @@
         "bahrain",
         "islam"
       ],
-      "latencyMs": 1126
+      "latencyMs": 1490
     },
     {
       "id": "7ea58b1d-e502-4e03-abb1-65b2408bab2d",
@@ -2087,7 +2087,7 @@
         "islamic",
         "religion"
       ],
-      "latencyMs": 924
+      "latencyMs": 1280
     },
     {
       "id": "0e42abac-460f-4ef3-b742-818d584f6762",
@@ -2109,7 +2109,7 @@
         "mosque",
         "religion"
       ],
-      "latencyMs": 1310
+      "latencyMs": 1665
     },
     {
       "id": "186ff22a-2697-4ecc-9371-5b03d9ec61e3",
@@ -2128,7 +2128,7 @@
         "quran",
         "islamic"
       ],
-      "latencyMs": 697
+      "latencyMs": 1089
     },
     {
       "id": "7e2023bb-e40a-4111-8ac2-1c8527ae977a",
@@ -2149,7 +2149,7 @@
         "islamic",
         "religious"
       ],
-      "latencyMs": 873
+      "latencyMs": 1358
     },
     {
       "id": "6705a426-e0da-4f75-9348-38643c3ac8f1",
@@ -2172,7 +2172,7 @@
         "library",
         "religious"
       ],
-      "latencyMs": 526
+      "latencyMs": 576
     },
     {
       "id": "73e650e1-310c-4eac-b671-7e0b776d44f3",
@@ -2195,7 +2195,7 @@
         "prayer",
         "prayers"
       ],
-      "latencyMs": 814
+      "latencyMs": 902
     },
     {
       "id": "46d54920-eece-4b59-b6f9-9ef271c41371",
@@ -2214,7 +2214,7 @@
         "quran",
         "islamic"
       ],
-      "latencyMs": 278
+      "latencyMs": 1244
     },
     {
       "id": "daa09c4e-3e34-45db-87bb-c3b8571f17a1",
@@ -2233,7 +2233,7 @@
         "quran",
         "islamic"
       ],
-      "latencyMs": 1044
+      "latencyMs": 1299
     },
     {
       "id": "7266feab-84b7-446b-9286-8fbed00de6f4",
@@ -2255,7 +2255,7 @@
         "islamic",
         "religion"
       ],
-      "latencyMs": 970
+      "latencyMs": 1400
     },
     {
       "id": "e7a348f2-cee7-4e37-adc0-6d91b57a5554",
@@ -2277,7 +2277,7 @@
         "islamic",
         "religion"
       ],
-      "latencyMs": 1136
+      "latencyMs": 1436
     },
     {
       "id": "aad245cf-6e7a-4b99-a215-c6f21c6aea4c",
@@ -2299,7 +2299,7 @@
         "persian",
         "religion"
       ],
-      "latencyMs": 978
+      "latencyMs": 1490
     },
     {
       "id": "479e43d7-902b-4240-92a2-1bd3a29f4799",
@@ -2321,7 +2321,7 @@
         "islamic",
         "religion"
       ],
-      "latencyMs": 944
+      "latencyMs": 1421
     },
     {
       "id": "e82181dd-b7dd-4ba1-8c1b-2c7c8c715602",
@@ -2340,7 +2340,7 @@
         "quran",
         "islamic"
       ],
-      "latencyMs": 1364
+      "latencyMs": 1929
     },
     {
       "id": "d3fbfdc1-597b-4d72-85a2-f5514ed229ff",
@@ -2362,7 +2362,7 @@
         "islamic",
         "religion"
       ],
-      "latencyMs": 966
+      "latencyMs": 1365
     },
     {
       "id": "81dd7d70-e9a9-486c-856e-a44f8eaeef95",
@@ -2383,7 +2383,7 @@
         "quranic recitation",
         "tajweed"
       ],
-      "latencyMs": 100
+      "latencyMs": 590
     },
     {
       "id": "f6525431-74d1-4357-a5ec-af5bc4ce4e10",
@@ -2406,7 +2406,7 @@
         "quran",
         "religion"
       ],
-      "latencyMs": 924
+      "latencyMs": 1176
     },
     {
       "id": "5f349a7d-94f4-45c3-8380-1b69eac98591",
@@ -2429,7 +2429,7 @@
         "quran",
         "religion"
       ],
-      "latencyMs": 900
+      "latencyMs": 1242
     },
     {
       "id": "d008faac-137b-448f-82b0-7d458012f7aa",
@@ -2452,7 +2452,7 @@
         "islamic",
         "quran"
       ],
-      "latencyMs": 901
+      "latencyMs": 1183
     },
     {
       "id": "fd3f1605-fbaa-44a3-b4e1-9129ae6fede6",
@@ -2475,7 +2475,7 @@
         "quran",
         "religion"
       ],
-      "latencyMs": 865
+      "latencyMs": 1192
     },
     {
       "id": "19b673e5-2aa3-4236-9f79-be9e61dfb517",
@@ -2495,7 +2495,7 @@
         "hadith",
         "islamic"
       ],
-      "latencyMs": 1238
+      "latencyMs": 1926
     },
     {
       "id": "aae5e83c-a051-4595-9321-50996f3b6b45",
@@ -2518,7 +2518,7 @@
         "islamic",
         "quran"
       ],
-      "latencyMs": 939
+      "latencyMs": 1426
     },
     {
       "id": "ec51ddfb-6026-418d-8d4c-66760e8bdef5",
@@ -2541,7 +2541,7 @@
         "islamic",
         "quran"
       ],
-      "latencyMs": 1451
+      "latencyMs": 1340
     },
     {
       "id": "48976256-27d8-4364-81fe-68757078dce2",
@@ -2560,7 +2560,7 @@
         "nasheed",
         "islam music"
       ],
-      "latencyMs": 323
+      "latencyMs": 808
     },
     {
       "id": "1020f3df-3507-476a-85ca-152e03cb75ff",
@@ -2582,7 +2582,7 @@
         "muslim",
         "turk"
       ],
-      "latencyMs": 888
+      "latencyMs": 1439
     },
     {
       "id": "d213de0e-86fa-4b09-99d3-fe36bf66993b",
@@ -2600,7 +2600,7 @@
       "tags": [
         "nasheed"
       ],
-      "latencyMs": 308
+      "latencyMs": 647
     },
     {
       "id": "c16f41f7-668c-409f-aeda-d1d1bb3f1761",
@@ -2622,7 +2622,7 @@
         "islamic",
         "konya"
       ],
-      "latencyMs": 813
+      "latencyMs": 1207
     },
     {
       "id": "b70ed344-6abc-4418-826b-5e8c502fc506",
@@ -2641,7 +2641,7 @@
         "nasheed",
         "islamic، classical"
       ],
-      "latencyMs": 962
+      "latencyMs": 1308
     },
     {
       "id": "ac818ec6-d595-44f1-a8e1-6ffc9ef308b0",
@@ -2660,7 +2660,7 @@
         "nasheed",
         "islamic، classical"
       ],
-      "latencyMs": 847
+      "latencyMs": 1638
     },
     {
       "id": "8bbeb6fd-33be-46fe-9750-cafdb05e8b70",
@@ -2681,7 +2681,7 @@
         "islamic music",
         "religious"
       ],
-      "latencyMs": 940
+      "latencyMs": 1356
     },
     {
       "id": "62978ad7-a686-46cb-b45a-d81102e21d85",
@@ -2700,7 +2700,7 @@
         "nasheed",
         "islamic، classical"
       ],
-      "latencyMs": 1147
+      "latencyMs": 1395
     },
     {
       "id": "869d6802-36b4-487f-900a-3b26cd9e5ee1",
@@ -2719,7 +2719,7 @@
         "nasheed",
         "islamic، classical"
       ],
-      "latencyMs": 1013
+      "latencyMs": 1302
     },
     {
       "id": "103e4ac1-09ef-4d89-afe2-5f3ae92576ed",
@@ -2738,7 +2738,7 @@
         "nasheed",
         "islamic، classical"
       ],
-      "latencyMs": 1113
+      "latencyMs": 1248
     },
     {
       "id": "d34ca676-1bc3-4578-80e0-2a99f41e3dda",
@@ -2757,7 +2757,7 @@
         "nasheed",
         "islamic، classical"
       ],
-      "latencyMs": 1019
+      "latencyMs": 1226
     },
     {
       "id": "bafb06c5-1278-444f-81a4-b045dce5e80f",
@@ -2776,7 +2776,7 @@
         "world",
         "talk & speech"
       ],
-      "latencyMs": 1506
+      "latencyMs": 1525
     },
     {
       "id": "a224255e-160e-4ade-8ef0-586e436f78b0",
@@ -2794,7 +2794,7 @@
       "tags": [
         "world"
       ],
-      "latencyMs": 762
+      "latencyMs": 1118
     },
     {
       "id": "d15e2dfa-6d7b-45db-9a88-30332940f01d",
@@ -2814,7 +2814,7 @@
         "islam",
         "talk"
       ],
-      "latencyMs": 534
+      "latencyMs": 679
     },
     {
       "id": "81ded047-7d82-42b3-b86c-0eff2380e92e",
@@ -2832,7 +2832,7 @@
       "tags": [
         "world"
       ],
-      "latencyMs": 1519
+      "latencyMs": 1401
     },
     {
       "id": "31a1c268-95a1-4cc3-95fe-f004b7f52208",
@@ -2851,7 +2851,7 @@
         "world",
         "islamic"
       ],
-      "latencyMs": 1725
+      "latencyMs": 1690
     },
     {
       "id": "fbf0bb38-272f-438a-b8f3-d325b2232df8",
@@ -2873,7 +2873,7 @@
         "islamic",
         "journalism"
       ],
-      "latencyMs": 1875
+      "latencyMs": 2185
     },
     {
       "id": "1093d2fd-d68a-41b9-9f0e-8040ec6c0254",
@@ -2893,7 +2893,7 @@
         "islamic",
         "religious"
       ],
-      "latencyMs": 1800
+      "latencyMs": 1727
     },
     {
       "id": "e22b42d8-c4cb-44a8-b0e7-7ff32f159a48",
@@ -2916,7 +2916,7 @@
         "religious",
         "talk"
       ],
-      "latencyMs": 932
+      "latencyMs": 1377
     },
     {
       "id": "65da3e39-454e-4280-9c85-9f518ec51b71",
@@ -2939,7 +2939,7 @@
         "religious",
         "talk"
       ],
-      "latencyMs": 874
+      "latencyMs": 829
     },
     {
       "id": "d8dc1854-2b4b-42c0-8a5c-f040a96786d2",
@@ -2960,7 +2960,7 @@
         "religious",
         "talk"
       ],
-      "latencyMs": 1353
+      "latencyMs": 1351
     },
     {
       "id": "e089d23a-1832-421d-95ad-9c59af2f3181",
@@ -2981,7 +2981,7 @@
         "islamic",
         "religious"
       ],
-      "latencyMs": 911
+      "latencyMs": 1311
     },
     {
       "id": "954568ae-9047-4f0e-826b-c6b7996d57aa",
@@ -3000,7 +3000,7 @@
         "world",
         "islamic"
       ],
-      "latencyMs": 1334
+      "latencyMs": 1316
     },
     {
       "id": "1bc2eb42-9a7d-4a8b-8683-3ebb94e43db8",
@@ -3020,28 +3020,7 @@
         "islamic",
         "religious"
       ],
-      "latencyMs": 1542
-    },
-    {
-      "id": "7eee0d0c-b7dd-4174-a5c9-008d5e867652",
-      "name": "WMDA 93.5 - The Memphis Clarion - Memphis, Tennessee",
-      "countryCode": "US",
-      "country": "United States",
-      "countryAr": "الولايات المتحدة",
-      "flag": "🇺🇸",
-      "category": "quran",
-      "streamUrl": "https://listen.radioking.com/radio/93877/stream/132370",
-      "codec": "MP3",
-      "bitrate": 128,
-      "isHls": false,
-      "logoUrl": "https://thememphisclarion.org/wp-content/uploads/2018/01/logo_radio_station_website.png",
-      "tags": [
-        "quran",
-        "community radio",
-        "islam",
-        "islamic religion"
-      ],
-      "latencyMs": 1582
+      "latencyMs": 699
     },
     {
       "id": "2475eaa5-53b8-47c1-b30c-1a2c6433e81e",
@@ -3064,7 +3043,7 @@
         "quran",
         "religious"
       ],
-      "latencyMs": 555
+      "latencyMs": 553
     },
     {
       "id": "75ead783-da0e-42b8-8933-44332c390181",
@@ -3083,7 +3062,7 @@
         "quran",
         "music"
       ],
-      "latencyMs": 1574
+      "latencyMs": 1454
     },
     {
       "id": "43fd050f-0fdf-45d0-8e25-f6d230ad5fcb",
@@ -3102,7 +3081,7 @@
         "quran",
         "islamic"
       ],
-      "latencyMs": 67
+      "latencyMs": 325
     }
   ]
 }
