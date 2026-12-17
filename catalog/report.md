@@ -1,12 +1,12 @@
 # Islamic Radio — Station Catalog Verification Report
 
-- **Generated:** 2026-12-16T16:52:57.579Z
+- **Generated:** 2026-12-17T12:39:29.618Z
 - **Mode:** verify-only
 - **Curated flagship stations live:** 18
-- **Total candidates evaluated:** 144
-- **Passed pre-filter (HTTPS + compatible codec + Islamic content):** 144
+- **Total candidates evaluated:** 143
+- **Passed pre-filter (HTTPS + compatible codec + Islamic content):** 143
 - **Live probe passed:** 142
-- **Live probe failed:** 2
+- **Live probe failed:** 1
 - **Final catalog count:** 142
 
 ## Breakdown by Category
@@ -48,43 +48,42 @@
 | Reason | Count |
 | :--- | ---: |
 | `curated:http-403` | 1 |
-| `http-503` | 1 |
 
 ## Curated & Top Verified Stations
 | Name | Country | Category | Codec | Latency |
 | :--- | :--- | :--- | :--- | ---: |
-| Holy Quran Radio – Saudi Arabia إذاعة القرآن الكريم السعودية | 🇸🇦 Saudi Arabia | `quran` | HLS | 478ms |
-| Sharjah Holy Quran Radio إذاعة الشارقة للقرآن الكريم | 🇦🇪 United Arab Emirates | `quran` | AAC+ | 628ms |
-| Jordan Holy Quran Radio إذاعة القرآن الكريم الأردنية | 🇯🇴 Jordan | `quran` | HLS | 643ms |
-| Zitouna FM إذاعة الزيتونة | 🇹🇳 Tunisia | `quran` | MP3 | 890ms |
-| Algeria Holy Quran Radio إذاعة القرآن الكريم الجزائر | 🇩🇿 Algeria | `quran` | MP3 | 1198ms |
-| Holy Quran Radio – Sana'a إذاعة القرآن الكريم صنعاء | 🇾🇪 Yemen | `quran` | MP3 | 942ms |
-| Noor Al-Eman نور الإيمان | 🇾🇪 Yemen | `quran` | MP3 | 1019ms |
-| Almunir Radio – Tripoli إذاعة المنير | 🇱🇾 Libya | `quran` | MP3 | 1584ms |
-| Abdulrahman Al-Sudais عبدالرحمن السديس | 🌍 Worldwide | `reciters` | AAC+ | 1561ms |
-| Saud Al-Shuraim سعود الشريم | 🌍 Worldwide | `reciters` | AAC+ | 1551ms |
-| Abdulbasit Abdulsamad عبدالباسط عبدالصمد | 🌍 Worldwide | `reciters` | AAC | 1001ms |
-| Muhammad Siddiq Al-Minshawi محمد صديق المنشاوي | 🌍 Worldwide | `reciters` | AAC | 1369ms |
-| Yasser Al-Dosari ياسر الدوسري | 🌍 Worldwide | `reciters` | AAC+ | 1553ms |
-| Mishary Rashid Alafasy مشاري راشد العفاسي | 🌍 Worldwide | `reciters` | MP3 | 1130ms |
-| Mahmoud Khalil Al-Hussary محمود خليل الحصري | 🌍 Worldwide | `reciters` | MP3 | 1138ms |
-| Tarateel – Short Recitations تراتيل قصيرة متميزة | 🌍 Worldwide | `reciters` | MP3 | 1138ms |
-| Morning Adhkar أذكار الصباح | 🌍 Worldwide | `lectures` | MP3 | 1146ms |
-| In the Shade of the Seerah في ظلال السيرة النبوية | 🌍 Worldwide | `lectures` | MP3 | 1147ms |
-| Holy Quran Radio – Cairo إذاعة القرآن الكريم من القاهرة | 🇪🇬 Egypt | `quran` | MP3 | 591ms |
-| Radio Ibrahim Al-Akdar إبراهيم الأخضر | 🌍 Worldwide | `reciters` | MP3 | 222ms |
-| Radio Shaik Abu Bakr Al Shatri شيخ أبو بكر الشاطري | 🌍 Worldwide | `reciters` | MP3 | 248ms |
-| Radio Ahmad Al-Ajmy أحمد العجمي | 🌍 Worldwide | `reciters` | MP3 | 238ms |
-| Radio Idrees Abkr إدريس أبكر | 🌍 Worldwide | `reciters` | MP3 | 243ms |
-| Radio Khaled Al-Qahtani خالد القحطاني | 🌍 Worldwide | `reciters` | MP3 | 240ms |
-| Radio Saud Al-Shuraim سعود الشريم | 🌍 Worldwide | `reciters` | MP3 | 303ms |
-| Radio Slaah Bukhatir صلاح بو خاطر | 🌍 Worldwide | `reciters` | MP3 | 320ms |
-| Radio Abdulbasit Abdulsamad عبدالباسط عبدالصمد (Mujawwad) | 🌍 Worldwide | `reciters` | MP3 | 311ms |
-| Radio Abdulbasit Abdulsamad عبدالباسط عبدالصمد (Warsh) | 🌍 Worldwide | `reciters` | MP3 | 302ms |
-| Radio Abdulbasit Abdulsamad عبدالباسط عبدالصمد | 🌍 Worldwide | `reciters` | MP3 | 299ms |
-| Radio Abdulrahman Alsudaes عبدالرحمن السديس | 🌍 Worldwide | `reciters` | MP3 | 319ms |
-| Radio Abdullah Basfer عبدالله بصفر | 🌍 Worldwide | `reciters` | MP3 | 315ms |
-| Radio Abdullah Al-Johany عبدالله عواد الجهني | 🌍 Worldwide | `reciters` | MP3 | 303ms |
-| Radio Ali Alhuthaifi علي بن عبدالرحمن الحذيفي | 🌍 Worldwide | `reciters` | MP3 | 306ms |
-| Radio Ali Alhuthaifi علي الحذيفي (Qalun) | 🌍 Worldwide | `reciters` | MP3 | 301ms |
-| Radio Ali Jaber علي جابر | 🌍 Worldwide | `reciters` | MP3 | 294ms |
+| Holy Quran Radio – Saudi Arabia إذاعة القرآن الكريم السعودية | 🇸🇦 Saudi Arabia | `quran` | HLS | 346ms |
+| Sharjah Holy Quran Radio إذاعة الشارقة للقرآن الكريم | 🇦🇪 United Arab Emirates | `quran` | AAC+ | 563ms |
+| Jordan Holy Quran Radio إذاعة القرآن الكريم الأردنية | 🇯🇴 Jordan | `quran` | HLS | 668ms |
+| Zitouna FM إذاعة الزيتونة | 🇹🇳 Tunisia | `quran` | MP3 | 848ms |
+| Algeria Holy Quran Radio إذاعة القرآن الكريم الجزائر | 🇩🇿 Algeria | `quran` | MP3 | 797ms |
+| Holy Quran Radio – Sana'a إذاعة القرآن الكريم صنعاء | 🇾🇪 Yemen | `quran` | MP3 | 844ms |
+| Noor Al-Eman نور الإيمان | 🇾🇪 Yemen | `quran` | MP3 | 869ms |
+| Almunir Radio – Tripoli إذاعة المنير | 🇱🇾 Libya | `quran` | MP3 | 1435ms |
+| Abdulrahman Al-Sudais عبدالرحمن السديس | 🌍 Worldwide | `reciters` | AAC+ | 1095ms |
+| Saud Al-Shuraim سعود الشريم | 🌍 Worldwide | `reciters` | AAC+ | 1111ms |
+| Abdulbasit Abdulsamad عبدالباسط عبدالصمد | 🌍 Worldwide | `reciters` | AAC | 617ms |
+| Muhammad Siddiq Al-Minshawi محمد صديق المنشاوي | 🌍 Worldwide | `reciters` | AAC | 911ms |
+| Yasser Al-Dosari ياسر الدوسري | 🌍 Worldwide | `reciters` | AAC+ | 1106ms |
+| Mishary Rashid Alafasy مشاري راشد العفاسي | 🌍 Worldwide | `reciters` | MP3 | 730ms |
+| Mahmoud Khalil Al-Hussary محمود خليل الحصري | 🌍 Worldwide | `reciters` | MP3 | 1195ms |
+| Tarateel – Short Recitations تراتيل قصيرة متميزة | 🌍 Worldwide | `reciters` | MP3 | 738ms |
+| Morning Adhkar أذكار الصباح | 🌍 Worldwide | `lectures` | MP3 | 754ms |
+| In the Shade of the Seerah في ظلال السيرة النبوية | 🌍 Worldwide | `lectures` | MP3 | 753ms |
+| Holy Quran Radio – Cairo إذاعة القرآن الكريم من القاهرة | 🇪🇬 Egypt | `quran` | MP3 | 896ms |
+| Radio Ibrahim Al-Akdar إبراهيم الأخضر | 🌍 Worldwide | `reciters` | MP3 | 240ms |
+| Radio Shaik Abu Bakr Al Shatri شيخ أبو بكر الشاطري | 🌍 Worldwide | `reciters` | MP3 | 349ms |
+| Radio Ahmad Al-Ajmy أحمد العجمي | 🌍 Worldwide | `reciters` | MP3 | 267ms |
+| Radio Idrees Abkr إدريس أبكر | 🌍 Worldwide | `reciters` | MP3 | 305ms |
+| Radio Khaled Al-Qahtani خالد القحطاني | 🌍 Worldwide | `reciters` | MP3 | 310ms |
+| Radio Saud Al-Shuraim سعود الشريم | 🌍 Worldwide | `reciters` | MP3 | 314ms |
+| Radio Slaah Bukhatir صلاح بو خاطر | 🌍 Worldwide | `reciters` | MP3 | 424ms |
+| Radio Abdulbasit Abdulsamad عبدالباسط عبدالصمد (Mujawwad) | 🌍 Worldwide | `reciters` | MP3 | 438ms |
+| Radio Abdulbasit Abdulsamad عبدالباسط عبدالصمد (Warsh) | 🌍 Worldwide | `reciters` | MP3 | 267ms |
+| Radio Abdulbasit Abdulsamad عبدالباسط عبدالصمد | 🌍 Worldwide | `reciters` | MP3 | 367ms |
+| Radio Abdulrahman Alsudaes عبدالرحمن السديس | 🌍 Worldwide | `reciters` | MP3 | 258ms |
+| Radio Abdullah Basfer عبدالله بصفر | 🌍 Worldwide | `reciters` | MP3 | 360ms |
+| Radio Abdullah Al-Johany عبدالله عواد الجهني | 🌍 Worldwide | `reciters` | MP3 | 355ms |
+| Radio Ali Alhuthaifi علي بن عبدالرحمن الحذيفي | 🌍 Worldwide | `reciters` | MP3 | 362ms |
+| Radio Ali Alhuthaifi علي الحذيفي (Qalun) | 🌍 Worldwide | `reciters` | MP3 | 388ms |
+| Radio Ali Jaber علي جابر | 🌍 Worldwide | `reciters` | MP3 | 298ms |
